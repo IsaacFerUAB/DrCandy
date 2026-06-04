@@ -1,0 +1,18 @@
+Board::~Board()
+{
+    
+    for (int x = 0; x < m_ancho; x++)
+    {
+        for (int y = 0; y < m_altura; y++)
+        {
+            if (m_matriz[x][y] != nullptr)
+            {
+                delete m_matriz[x][y];
+                m_matriz[x][y] = nullptr;
+            }
+        }
+        delete[] m_matriz[x];
+    }
+
+    delete[] m_matriz;
+}

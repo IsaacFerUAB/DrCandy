@@ -96,7 +96,7 @@ private:
     bool comprobarEnFila(int x, int y, CandyType tipo) const; //auxiliares de shouldexplode
     bool comprobarEnColumna(int x, int y, CandyType tipo) const;//same
     bool comprobarDiagonales(int x, int y, CandyType tipo) const;
-    Candy* m_matriz[DEFAULT_BOARD_WIDTH][DEFAULT_BOARD_HEIGHT];
+    Candy*** m_matriz;
 };
 
 #endif

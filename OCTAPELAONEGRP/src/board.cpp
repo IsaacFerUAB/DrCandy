@@ -9,8 +9,13 @@ Board::Board(int width, int height)
     m_ancho = width;
     m_altura = height;
 
+    m_matriz = new Candy**[DEFAULT_BOARD_HEIGHT];
+
+    
     for(int i = 0; i < DEFAULT_BOARD_WIDTH; i++)
     {
+        m_matriz[i] = new Candy*[DEFAULT_BOARD_HEIGHT];
+
         for(int j = 0; j < DEFAULT_BOARD_HEIGHT; j++)
         {
             m_matriz[i][j] = nullptr; //nullptr es un puntero nulo (mas safe)
@@ -20,8 +25,15 @@ Board::Board(int width, int height)
 
 Board::~Board()
 {
+    for(int i = 0; i < DEFAULT_BOARD_WIDTH; i++)
+    {
+        for(int j = 0; j < DEFAULT_BOARD_HEIGHT; i++ )
+        {
+            delete[i][j] m_matriz;
+        }
+            delete[i] m_matriz ;
+    }
     
-    // Implement
 }
 
 
@@ -65,7 +77,7 @@ bool Board::comprobarEnFila(int x, int y, CandyType tipo) const
 
 
     //hacia la izq
-    Candy* igualIzq1 = getCell(x - 1, y);
+    Candy* s = getCell(x - 1, y);
 
     if (igualIzq1 != nullptr && igualIzq1->getType() == tipo)
     {
@@ -319,12 +331,6 @@ vector<Candy*> Board::explodeAndDrop()
     return caramelosExplotados;
 }
 
-Candy candyRed(CandyType::TYPE_RED);
-Candy candyGreen(CandyType::TYPE_GREEN);
-Candy candyBlue(CandyType::TYPE_BLUE);
-Candy candyYellow(CandyType::TYPE_YELLOW);
-Candy candyOrange(CandyType::TYPE_ORANGE);
-Candy candyPurple(CandyType::TYPE_PURPLE);
 
 bool Board::dump(const std::string& output_path) const
 {
@@ -393,6 +399,7 @@ bool Board::load(const std::string& input_path)
     {
         return false;
     }
+
     archivo >> m_ancho >> m_altura;
 
     for (int i = 0; i < DEFAULT_BOARD_WIDTH; i++)
@@ -420,32 +427,32 @@ bool Board::load(const std::string& input_path)
                 {
                     case 'R':
                     {
-                        m_matriz[x][y] = &candyRed;
+                        m_matriz[x][y] = new Candy(CandyType::TYPE_RED);
                         break;
                     }     
                     case 'G':
                     {
-                        m_matriz[x][y] = &candyGreen;
+                        m_matriz[x][y] = new Candy(CandyType::TYPE_GREEN);
                         break;
                     }
                     case 'Y':
                     {
-                        m_matriz[x][y] = &candyYellow;
+                        m_matriz[x][y] = new Candy(CandyType::TYPE_YELLOW);
                         break;
                     }
                     case 'B':
                     {
-                        m_matriz[x][y] = &candyBlue;
+                        m_matriz[x][y] = Candy(CandyType::TYPE_BLUE);
                         break;
                     }
                     case 'P':
                     {
-                        m_matriz[x][y] = &candyPurple;
+                        m_matriz[x][y] = Candy(CandyType::TYPE_PURPLE);
                         break;
                     }
                     case 'O':
                     {
-                        m_matriz[x][y] = &candyOrange;
+                        m_matriz[x][y] = Candy(CandyType::TYPE_ORANGE);
                         break;
                     }
                     default:

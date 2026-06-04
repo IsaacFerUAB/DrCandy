@@ -1,0 +1,36 @@
+﻿  board.cpp
+  game.cpp
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(32,26): error C2760: error de sintaxis: "m_matriz" no se esperaba aquí; se esperaba "{"
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(32,34): error C2059: error de sintaxis: ';'
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(82,9): error C2065: 'igualIzq1': identificador no declarado
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(82,33): error C2065: 'igualIzq1': identificador no declarado
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(445,40): error C2440: '=': no se puede realizar la conversión de 'Candy' a 'Candy *'
+      C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(445,40):
+      No hay disponible ningún operador de conversión definido por el usuario que pueda realizar esta conversión, o bien no se puede llamar al operador
+  
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(450,40): error C2440: '=': no se puede realizar la conversión de 'Candy' a 'Candy *'
+      C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(450,40):
+      No hay disponible ningún operador de conversión definido por el usuario que pueda realizar esta conversión, o bien no se puede llamar al operador
+  
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(455,40): error C2440: '=': no se puede realizar la conversión de 'Candy' a 'Candy *'
+      C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.cpp(455,40):
+      No hay disponible ningún operador de conversión definido por el usuario que pueda realizar esta conversión, o bien no se puede llamar al operador
+  
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\game.cpp(18,38): error C3861: 'generateRandomCandy': no se encontró el identificador
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\game.cpp(89,15): error C2352: 'Board::dump': una llamada de una función miembro no estática requiere un objeto
+      C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\board.h(56,10):
+      vea la declaración de 'Board::dump'
+  
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\game.cpp(90,18): error C2079: 'archivo' utiliza class 'std::basic_ofstream<char,std::char_traits<char>>' sin definir
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\game.cpp(92,5): error C2059: error de sintaxis: '}'
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\game.cpp(102,5): error C2065: 'archivo': identificador no declarado
+C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\game.cpp(121,17): error C2039: "generateRandomCandy": no es un miembro de "Game"
+      C:\Users\isaac\Documents\Dr_Candy\Proyecto\src\game.h(18,7):
+      vea la declaración de 'Game'
+  
+  util.cpp
+  test.cpp
+\test\test.cpp(1,1): error C1083: No se puede abrir el archivo origen: '..\..\test\test.cpp': No such file or directory
+  (compilando archivo de origen "/test/test.cpp")
+  
+  Generando código...
